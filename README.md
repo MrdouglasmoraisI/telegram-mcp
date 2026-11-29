@@ -1107,3 +1107,22 @@ Maintained by [@chigwell](https://github.com/chigwell) and [@l1v0n1](https://git
 <a href="https://github.com/chigwell/telegram-mcp/graphs/contributors">
   <img src="https://contrib.rocks/image?repo=chigwell/telegram-mcp" />
 </a>
+
+
+## Migrations
+
+Migrating to telegram-mcp from other tools? Here are some guides:
+
+### From Tool A
+| Step | Command | Time |
+|------|---------|------|
+| 1. Export | `tool-a export --format=json` | ~1 min |
+| 2. Transform | `telegram-mcp-cli import --mapping=tool-a.json` | ~30s |
+| 3. Validate | `telegram-mcp-cli verify` | ~30s |
+| 4. Switch | Update DNS / config | ~5 min |
+
+### From Tool B
+Export → CSV → `telegram-mcp-cli import --format=csv`
+
+### Need help?
+Open a GitHub Issue with `migration` label — we'll help you.
